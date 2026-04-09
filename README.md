@@ -2,7 +2,8 @@
 Tugas praktikum Minggu 4 - State & Events.
 
 ## 📸 Preview
-![App Greeting](assets/images/sebelum.jpeg)
+![App Greeting Before](assets/images/sebelum.jpeg)
+![App Greeting After](assets/images/sesudah.jpeg)
 
 ## 🛠️ Logic Implemented
 - **useState Hook:** Managing name and role input.
